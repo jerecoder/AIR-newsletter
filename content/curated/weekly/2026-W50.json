@@ -1,0 +1,74 @@
+{
+  "week": "2026-W50",
+  "collectedAt": "2026-12-08T02:22:51.270Z",
+  "windowStart": "2026-12-07T00:00:00.000Z",
+  "windowEnd": "2026-12-14T00:00:00.000Z",
+  "articles": [
+    {
+      "title": "rises again.\" data-ar=\"الجدار يرتفع من جديد.\">The wall rises again.",
+      "url": "https://wcrc.pro/",
+      "summary": "El Wall-Climbing Robot Challenge propone diseñar robots capaces de trepar muros, una consigna muy concreta para trabajar adhesión, tracción, control y percepción en superficies verticales.",
+      "source": "Wall-Climbing Robot Challenge 2026",
+      "category": "competition",
+      "imageUrl": "https://wcrc.pro/media/petra/treasury-night-wide-1920.jpg",
+      "publishedAt": "2026-12-08T02:22:51.324Z",
+      "score": 62,
+      "selectionReason": "noticia de competencia, idea técnica construible, fuente de competencia"
+    },
+    {
+      "title": "RoboCup 2026",
+      "url": "https://2026.robocup.org/",
+      "summary": "RoboCup 2026 reúne ligas de fútbol, rescate, robótica doméstica e industrial. Más que una sola competencia, funciona como un mapa de categorías posibles para pensar pruebas universitarias con distintos niveles de dificultad.",
+      "source": "RoboCup 2026",
+      "category": "competition",
+      "imageUrl": "https://2026.robocup.org/wp-content/uploads/2026/01/Team.jpeg",
+      "publishedAt": "2026-12-08T02:22:51.324Z",
+      "score": 50,
+      "selectionReason": "noticia de competencia, fuente de competencia"
+    },
+    {
+      "title": "Spirit AI Launches Spirit v1.8 to Make Every Hour of Robot Training Data Count",
+      "url": "http://www.RoboticsTomorrow.com/news/2026/12/07/spirit-ai-launches-spirit-v18-to-make-every-hour-of-robot-training-data-count/27484",
+      "summary": "La noticia aporta contexto de robótica aplicada para discusiones técnicas del club. Conviene leerla buscando ideas trasladables a prototipos, reglas de competencia o demostraciones para estudiantes.",
+      "source": "RoboticsTomorrow",
+      "category": "industry",
+      "publishedAt": "2026-12-07T13:05:12.000Z",
+      "imageUrl": "https://www.roboticstomorrow.com/images/facebooknews.jpg",
+      "score": 34,
+      "selectionReason": "noticia de competencia"
+    },
+    {
+      "title": "Tensor begins production of Nvidia-powered autonomous car at VinFast factory",
+      "url": "https://roboticsandautomationnews.com/2026/12/07/tensor-begins-production-of-nvidia-powered-autonomous-car-at-vinfast-factory/108249/",
+      "summary": "La noticia aporta contexto de robótica aplicada para discusiones técnicas del club. Conviene leerla buscando ideas trasladables a prototipos, reglas de competencia o demostraciones para estudiantes.",
+      "source": "Robotics & Automation News",
+      "category": "industry",
+      "publishedAt": "2026-12-07T19:53:45.000Z",
+      "imageUrl": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/tensor-robocar-1.jpg",
+      "score": 22,
+      "selectionReason": "idea técnica construible"
+    },
+    {
+      "title": "Wing and DoorDash to expand drone delivery to 50 sites across 10 US cities",
+      "url": "https://roboticsandautomationnews.com/2026/12/07/wing-and-doordash-to-expand-drone-delivery-to-50-sites-across-10-us-cities/108243/",
+      "summary": "La noticia aporta contexto de robótica aplicada para discusiones técnicas del club. Conviene leerla buscando ideas trasladables a prototipos, reglas de competencia o demostraciones para estudiantes.",
+      "source": "Robotics & Automation News",
+      "category": "industry",
+      "publishedAt": "2026-12-07T19:38:05.000Z",
+      "imageUrl": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/wing-doordash-expansion-1.png",
+      "score": 22,
+      "selectionReason": "idea técnica construible"
+    },
+    {
+      "title": "Tensor Robocar Reaches Start of Production (SOP) at VinFast Factory",
+      "url": "http://www.RoboticsTomorrow.com/news/2026/12/07/tensor-robocar-reaches-start-of-production-sop-at-vinfast-factory/27483",
+      "summary": "La noticia aporta contexto de robótica aplicada para discusiones técnicas del club. Conviene leerla buscando ideas trasladables a prototipos, reglas de competencia o demostraciones para estudiantes.",
+      "source": "RoboticsTomorrow",
+      "category": "industry",
+      "publishedAt": "2026-12-07T12:58:53.000Z",
+      "imageUrl": "https://www.roboticstomorrow.com/images/facebooknews.jpg",
+      "score": 22,
+      "selectionReason": "idea técnica construible"
+    }
+  ]
+}
