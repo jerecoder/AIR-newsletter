@@ -1,0 +1,74 @@
+{
+  "week": "2026-W52",
+  "collectedAt": "2026-12-21T21:11:13.982Z",
+  "windowStart": "2026-12-21T00:00:00.000Z",
+  "windowEnd": "2026-12-28T00:00:00.000Z",
+  "articles": [
+    {
+      "title": "rises again.\" data-ar=\"الجدار يرتفع من جديد.\">The wall rises again.",
+      "url": "https://wcrc.pro/",
+      "summary": "El Wall-Climbing Robot Challenge propone diseñar robots capaces de trepar muros, una consigna muy concreta para trabajar adhesión, tracción, control y percepción en superficies verticales.",
+      "source": "Wall-Climbing Robot Challenge 2026",
+      "category": "competition",
+      "imageUrl": "https://wcrc.pro/media/petra/treasury-night-wide-1920.jpg",
+      "publishedAt": "2026-12-21T21:11:14.032Z",
+      "score": 62,
+      "selectionReason": "noticia de competencia, idea técnica construible, fuente de competencia"
+    },
+    {
+      "title": "RoboCup 2026",
+      "url": "https://2026.robocup.org/",
+      "summary": "RoboCup 2026 reúne ligas de fútbol, rescate, robótica doméstica e industrial. Más que una sola competencia, funciona como un mapa de categorías posibles para pensar pruebas universitarias con distintos niveles de dificultad.",
+      "source": "RoboCup 2026",
+      "category": "competition",
+      "imageUrl": "https://2026.robocup.org/wp-content/uploads/2026/01/Team.jpeg",
+      "publishedAt": "2026-12-21T21:11:14.032Z",
+      "score": 50,
+      "selectionReason": "noticia de competencia, fuente de competencia"
+    },
+    {
+      "title": "Human Stories Behind the Robot: the human doubt behind intelligent robots",
+      "url": "https://robohub.org/human-stories-behind-the-robot-the-human-doubt-behind-intelligent-robots/",
+      "summary": "La nota presenta una línea de investigación robótica con posible aplicación en proyectos estudiantiles. Vale leerla buscando qué técnica se podría simplificar, simular o convertir en una prueba concreta para el club.",
+      "source": "Robohub",
+      "category": "research",
+      "publishedAt": "2026-12-21T13:11:10.000Z",
+      "imageUrl": "https://robohub.org/wp-content/uploads/2026/11/Banner-Human-Stories-Behind-the-Robot-1024x336.jpeg",
+      "score": 36,
+      "selectionReason": "encaja con equipos estudiantiles, valor técnico para aprender"
+    },
+    {
+      "title": "Six-wheel rover with a robotic arm in ROS 2 Jazzy + Gazebo Harmonic",
+      "url": "https://discourse.openrobotics.org/t/six-wheel-rover-with-a-robotic-arm-in-ros-2-jazzy-gazebo-harmonic/61326",
+      "summary": "El material de Open Robotics Discourse cubre una herramienta o discusión técnica que puede orientar decisiones de implementación en proyectos de AIR. Conviene revisarlo buscando ideas aplicables a ROS, simulación, integración o depuración.",
+      "source": "Open Robotics Discourse",
+      "category": "tooling",
+      "publishedAt": "2026-12-21T19:51:20.000Z",
+      "imageUrl": "https://us1.discourse-cdn.com/flex022/uploads/ros/original/3X/e/2/e2580bc2d1e3398c20399c8735572f973453b1a4.png",
+      "score": 22,
+      "selectionReason": "idea técnica construible"
+    },
+    {
+      "title": "Lumotive and onsemi develop long-range 3D sensing kit for autonomous robots",
+      "url": "https://roboticsandautomationnews.com/2026/12/21/lumotive-and-onsemi-develop-long-range-3d-sensing-kit-for-autonomous-robots/109184/",
+      "summary": "La noticia aporta contexto de robótica aplicada para discusiones técnicas del club. Conviene leerla buscando ideas trasladables a prototipos, reglas de competencia o demostraciones para estudiantes.",
+      "source": "Robotics & Automation News",
+      "category": "industry",
+      "publishedAt": "2026-12-21T18:34:44.000Z",
+      "imageUrl": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Lumotive-ON140-image2.png",
+      "score": 22,
+      "selectionReason": "idea técnica construible"
+    },
+    {
+      "title": "Hexagon study reveals gap between industrial autonomy ambitions and adoption",
+      "url": "https://roboticsandautomationnews.com/2026/12/21/hexagon-study-reveals-gap-between-industrial-autonomy-ambitions-and-adoption/109182/",
+      "summary": "La noticia aporta contexto de robótica aplicada para discusiones técnicas del club. Conviene leerla buscando ideas trasladables a prototipos, reglas de competencia o demostraciones para estudiantes.",
+      "source": "Robotics & Automation News",
+      "category": "industry",
+      "publishedAt": "2026-12-21T18:30:39.000Z",
+      "imageUrl": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/Hexagon-Autonomy-Unlocked-study-1.jpg",
+      "score": 22,
+      "selectionReason": "idea técnica construible"
+    }
+  ]
+}
